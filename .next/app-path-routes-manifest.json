@@ -1,0 +1,12 @@
+{
+  "/api/payments/verify/route": "/api/payments/verify",
+  "/_not-found/page": "/_not-found",
+  "/dashboard/orders/page": "/dashboard/orders",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/products/page": "/dashboard/products",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/login/page": "/login",
+  "/page": "/",
+  "/signup/page": "/signup",
+  "/s/[slug]/page": "/s/[slug]"
+}
